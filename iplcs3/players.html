@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>IPLStats - Players</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2>IPL Players</h2>
+
+      <!-- Search & Filter -->
+      <input
+        type="text"
+        id="playerSearch"
+        placeholder="Search Player by Name..."
+      />
+
+      <select id="roleFilter">
+        <option value="">All Roles</option>
+        <option value="Batsman">Batsman</option>
+        <option value="Bowler">Bowler</option>
+        <option value="Wicket-Keeper">Wicket-Keeper</option>
+        <option value="All-Rounder">All-Rounder</option>
+      </select>
+
+      <!-- Players Container -->
+      <div id="playersContainer" class="card-container"></div>
+    </div>
+  </body>
+</html>
